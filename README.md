@@ -3,9 +3,9 @@
 ![Title card on drafting vellum: the project name, the question "What sends workshop users to the ER?", and a ranked bar of the five tools with the largest estimated annual ER-treated injury burden for adults, 2006 to 2025, led by the bench or table saw](docs/images/readme-title-shop-injury-intelligence.png)
 
 <p align="center">
-  <a href="https://github.com/jameskbb/shop-injury-intelligence/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/shop-injury-intelligence/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="https://github.com/jameskrape/shop-injury-intelligence/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/shop-injury-intelligence/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge"></a>
-  <a href="pyproject.toml"><img alt="Python" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskbb%2Fshop-injury-intelligence%2Fmain%2Fpyproject.toml&query=%24.project%5B%27requires-python%27%5D&label=Python&style=for-the-badge&logo=python&logoColor=white&color=3776AB"></a>
+  <a href="pyproject.toml"><img alt="Python" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskrape%2Fshop-injury-intelligence%2Fmain%2Fpyproject.toml&query=%24.project%5B%27requires-python%27%5D&label=Python&style=for-the-badge&logo=python&logoColor=white&color=3776AB"></a>
   <a href="pyproject.toml"><img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-query%20engine-FFD500?style=for-the-badge&logo=duckdb&logoColor=black"></a>
   <a href="https://shop-injury-intelligence.streamlit.app/"><img alt="Live app" src="https://img.shields.io/badge/Live-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"></a>
 </p>
@@ -17,7 +17,7 @@ body those injuries occur, and what the underlying incident narratives reveal.
 **[Open the live app](https://shop-injury-intelligence.streamlit.app/)**: nothing to install, no
 account, no API key. It covers **2006–2025** and draws on **63,425** sampled ER case records
 involving workshop tools, which the app weights into national estimates. Spot a problem?
-[Open an issue](https://github.com/jameskbb/shop-injury-intelligence/issues).
+[Open an issue](https://github.com/jameskrape/shop-injury-intelligence/issues).
 
 ![Body Map: the interactive 3D body figure after picking Bench or Table Saw; the rest of the figure recedes and only the two hands carry ink, the areas where that tool's estimated ER-treated injuries concentrate](docs/screenshots/hero.png)
 
@@ -164,7 +164,7 @@ The [live app](https://shop-injury-intelligence.streamlit.app/) is the quickest 
 it yourself you need Python 3.13 and [uv](https://docs.astral.sh/uv/):
 
 ```bash
-git clone https://github.com/jameskbb/shop-injury-intelligence.git
+git clone https://github.com/jameskrape/shop-injury-intelligence.git
 cd shop-injury-intelligence
 uv sync --locked --python 3.13
 uv run --locked streamlit run app.py
@@ -392,6 +392,6 @@ exists for the same reason: an estimate nobody checked against the publisher is 
 ---
 
 Found a wrong number, a broken page or a confusing label?
-[Open an issue](https://github.com/jameskbb/shop-injury-intelligence/issues). The code is licensed
+[Open an issue](https://github.com/jameskrape/shop-injury-intelligence/issues). The code is licensed
 under the [MIT License](LICENSE). The NEISS data are U.S. public domain, published by CPSC (see
 [`docs/data-distribution.md`](docs/data-distribution.md)).
