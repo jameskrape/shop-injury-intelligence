@@ -184,6 +184,7 @@ button, input, select, textarea, [role="option"], [role="combobox"],
   min-width: 44px;
   min-height: 44px;
 }}
+[data-testid="stExpandSidebarButton"]:focus-visible {{ outline: 2px solid var(--wii-blueprint); }}
 [data-testid="stDecoration"] {{ display: none; }}
 body {{ overflow-x: hidden; }}
 img, svg {{ max-width: 100%; height: auto; }}
