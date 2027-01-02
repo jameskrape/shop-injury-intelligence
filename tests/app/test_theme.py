@@ -140,6 +140,16 @@ def test_css_applies_the_type_scale_to_streamlit_headings():
     assert theme.TYPE_BODY > theme.TYPE_LABEL > theme.TYPE_MICRO
 
 
+def test_css_keeps_the_sidebar_button_when_it_hides_the_toolbar():
+    """Streamlit puts the button that opens a closed sidebar inside the toolbar. Phones start with
+    the sidebar closed, so hiding the whole toolbar left them no way to the other pages."""
+    css = theme._CSS
+    toolbar = css.index('[data-testid="stToolbar"] {')
+    button = css.index('[data-testid="stExpandSidebarButton"] {')
+    assert "visibility: hidden" in css[toolbar : css.index("}", toolbar)]
+    assert "visibility: visible" in css[button : css.index("}", button)]
+
+
 def test_plotly_svg_text_is_forced_to_the_product_typeface():
     """Streamlit's chart theme writes font-family as an inline style on every SVG <text>; only an
     `!important` rule reaches it."""

@@ -178,6 +178,12 @@ button, input, select, textarea, [role="option"], [role="combobox"],
   border-right: 1px solid var(--wii-rule);
 }}
 [data-testid="stToolbar"] {{ visibility: hidden; height: 0; }}
+/* The toolbar holds the only control that opens a closed sidebar: keep it, thumb-sized. */
+[data-testid="stExpandSidebarButton"] {{
+  visibility: visible;
+  min-width: 44px;
+  min-height: 44px;
+}}
 [data-testid="stDecoration"] {{ display: none; }}
 body {{ overflow-x: hidden; }}
 img, svg {{ max-width: 100%; height: auto; }}
